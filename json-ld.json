@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Philippe Viman",
+  "url": "https://eotics.github.io/portfoliopro/accueil.html",
+  "image": "https://eotics.github.io/portfoliopro/immersif/video/affiche.jpg",
+  "jobTitle": "Développeur web — étudiant BTS SIO",
+  "sameAs": [
+    "https://github.com/Eotics",
+    "https://www.linkedin.com/in/philippe-viman/"
+  ]
+}
