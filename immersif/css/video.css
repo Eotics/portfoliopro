@@ -1,6 +1,6 @@
 /* ==========================================
    video.css — Plateau 1920×1080 de la vidéo "Exo présente le portfolio"
-   Même thème que maquette.css : katana & sakura, violet en vedette, cadres en verre.
+   Même thème que immersif.css : katana & sakura, violet en vedette, cadres en verre.
    Tout est en px : le plateau est mis à l'échelle de la fenêtre par js/video.js
    Aucune animation CSS : tout est piloté par la timeline GSAP (rendu image par image)
 ========================================== */

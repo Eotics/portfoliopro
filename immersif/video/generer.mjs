@@ -1,5 +1,5 @@
 /* ==========================================
-   generer.mjs — Rend la vidéo "Exo présente le portfolio" (maquette/video.html) en MP4
+   generer.mjs — Rend la vidéo "Exo présente le portfolio" (immersif/video.html) en MP4
    1920×1080, 30 images/s, H.264 : lisible partout (LinkedIn, Instagram, Windows, téléphones)
 
    Comment ça marche : chrome-headless-shell (Chrome sans fenêtre) est piloté par le protocole
@@ -13,11 +13,11 @@
    téléchargés dans ~/.cache/exo-video (sauf si NAVIGATEUR / FFMPEG_PATH indiquent leur chemin).
 
    Usage (depuis la racine du dépôt) :
-     node maquette/video/generer.mjs                   → maquette/video/exo-presente-le-portfolio.mp4
-     node maquette/video/generer.mjs --en              → maquette/video/exo-presents-the-portfolio.mp4
-                                                          (version anglaise : en/mockup/video.html)
-     node maquette/video/generer.mjs --apercu 3,12.5   → images PNG de contrôle (dossier APERCU_DIR
-                                                          ou maquette/video/apercu ; avec --en aussi)
+     node immersif/video/generer.mjs                   → immersif/video/exo-presente-le-portfolio.mp4
+     node immersif/video/generer.mjs --en              → immersif/video/exo-presents-the-portfolio.mp4
+                                                          (version anglaise : en/immersive/video.html)
+     node immersif/video/generer.mjs --apercu 3,12.5   → images PNG de contrôle (dossier APERCU_DIR
+                                                          ou immersif/video/apercu ; avec --en aussi)
 ========================================== */
 
 import { execFileSync, spawn } from "node:child_process";
@@ -29,11 +29,11 @@ import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
 const args = process.argv.slice(2);
-// --en : version anglaise (plateau en/mockup/video.html, mêmes minutages, textes traduits)
+// --en : version anglaise (plateau en/immersive/video.html, mêmes minutages, textes traduits)
 const EN = args.includes("--en");
 
 const ICI = path.dirname(fileURLToPath(import.meta.url));
-const PAGE = pathToFileURL(EN ? path.join(ICI, "..", "..", "en", "mockup", "video.html") : path.join(ICI, "..", "video.html")).href;
+const PAGE = pathToFileURL(EN ? path.join(ICI, "..", "..", "en", "immersive", "video.html") : path.join(ICI, "..", "video.html")).href;
 const SORTIE = path.join(ICI, EN ? "exo-presents-the-portfolio.mp4" : "exo-presente-le-portfolio.mp4");
 const CACHE = path.join(homedir(), ".cache", "exo-video");
 const IPS = 30;

@@ -1,5 +1,5 @@
 /* ==========================================
-   maquette.css — Exotic未来 · thème katana & sakura, 3D, cadres en verre
+   immersif.css — Exotic未来 · thème katana & sakura, 3D, cadres en verre
    Système : grille 12 colonnes, échelle typographique fluide,
    espacements sur une base de 8px. Palette : nuit sombre, le violet en
    couleur principale, le rose sakura dans les illustrations, une pointe
@@ -1112,7 +1112,7 @@ html:has(.video-modal[open]) {
   align-items: center;
   gap: clamp(var(--s-4), 2.5vw, var(--s-6));
 }
-/* Photo : maquette/img/photo.jpg (carrée). Sans fichier, les initiales s'affichent. */
+/* Photo : immersif/img/photo.jpg (carrée). Sans fichier, les initiales s'affichent. */
 .sheet__photo {
   position: relative;
   flex: 0 0 auto;

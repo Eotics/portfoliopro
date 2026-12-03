@@ -7,7 +7,7 @@
    window.EXO_RIG (js/main.js) fournit l'intro (0 → 1) et la progression des projets.
 
    Rebuild après modification :
-   npx esbuild maquette/src/scene.js --bundle --minify --format=iife --outfile=maquette/js/scene.js
+   npx esbuild immersif/src/scene.js --bundle --minify --format=iife --outfile=immersif/js/scene.js
 ========================================== */
 
 import * as THREE from "three";
@@ -305,7 +305,7 @@ function init() {
   let prochainClignement = 2;
   let poke = 0;
 
-  // Textes de l'écran : anglais quand la page est en anglais (en/mockup/), sinon français
+  // Textes de l'écran : anglais quand la page est en anglais (en/immersive/), sinon français
   const EN = document.documentElement.lang === "en";
   const PROJETS = EN
     ? ["EXOTIC.IA", "PORTFOLIO PRO", "SYS & NETWORKS", "BTS PROJECTS"]
