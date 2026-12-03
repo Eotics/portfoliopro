@@ -1,11 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Icône FEVIX Studio : variante d'usage violette (double barre argent → violet) -->
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#a855f7"/>
-      <stop offset="1" stop-color="#d946ef"/>
+    <linearGradient id="fond" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2A2A35"/>
+      <stop offset="1" stop-color="#0B0B0F"/>
+    </linearGradient>
+    <linearGradient id="barre1" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#9A9AA8"/>
+      <stop offset="0.55" stop-color="#F4F4F8"/>
+      <stop offset="1" stop-color="#D9D9E3"/>
+    </linearGradient>
+    <linearGradient id="barre2" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#B9B9C6"/>
+      <stop offset="0.5" stop-color="#C4B5FD"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
     </linearGradient>
   </defs>
-  <rect width="32" height="32" rx="7" fill="#07050f"/>
-  <rect x="1" y="1" width="30" height="30" rx="6" fill="none" stroke="url(#g)" stroke-width="1.2" opacity="0.5"/>
-  <text x="16" y="23" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="700" text-anchor="middle" fill="url(#g)">P</text>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#fond)"/>
+  <rect x="3.25" y="3.25" width="57.5" height="57.5" rx="12.75" fill="none" stroke="#8B5CF6" stroke-width="2.5"/>
+  <path d="M9 44h12C28 44 30 20 37 20H25C18 20 16 44 9 44z" fill="url(#barre1)"/>
+  <path d="M27 44h12C46 44 48 20 55 20H43C36 20 34 44 27 44z" fill="url(#barre2)"/>
 </svg>
