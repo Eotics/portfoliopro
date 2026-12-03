@@ -1,11 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Icône FEVIX Studio : variante d'usage argent -->
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#a855f7"/>
-      <stop offset="1" stop-color="#d946ef"/>
+    <linearGradient id="metal" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#F4F3F8"/>
+      <stop offset="0.35" stop-color="#DCDAE4"/>
+      <stop offset="0.65" stop-color="#C9C6D3"/>
+      <stop offset="1" stop-color="#ABA7B8"/>
     </linearGradient>
+    <radialGradient id="eclat" cx="0.3" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bord" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#8E8A9C"/>
+    </linearGradient>
+    <linearGradient id="barre" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#3A3A46"/>
+      <stop offset="0.3" stop-color="#1C1C24"/>
+      <stop offset="1" stop-color="#0B0B0F"/>
+    </linearGradient>
+    <filter id="ombre" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur stdDeviation="1.6"/>
+    </filter>
+    <filter id="ombre-barre" x="-30%" y="-50%" width="160%" height="220%">
+      <feGaussianBlur stdDeviation="0.5"/>
+    </filter>
+    <path id="b1" d="M11.75 38H21.75Q23.35 38 24.35 36.8L33.95 24.6Q35.75 22 37.75 22H27.75Q26.15 22 25.15 23.2L15.55 35.4Q13.75 38 11.75 38Z"/>
+    <path id="b2" d="M26.25 38H36.25Q37.85 38 38.85 36.8L48.45 24.6Q50.25 22 52.25 22H42.25Q40.65 22 39.65 23.2L30.05 35.4Q28.25 38 26.25 38Z"/>
   </defs>
-  <rect width="32" height="32" rx="7" fill="#07050f"/>
-  <rect x="1" y="1" width="30" height="30" rx="6" fill="none" stroke="url(#g)" stroke-width="1.2" opacity="0.5"/>
-  <text x="16" y="23" font-family="Menlo, Consolas, monospace" font-size="18" font-weight="700" text-anchor="middle" fill="url(#g)">P</text>
+
+  <!-- Ombre portée -->
+  <rect x="7" y="8.5" width="50" height="50" rx="11" fill="#000" opacity="0.55" filter="url(#ombre)"/>
+
+  <!-- Plaque métal -->
+  <rect x="6" y="6" width="52" height="52" rx="11" fill="url(#metal)"/>
+  <rect x="6" y="6" width="52" height="52" rx="11" fill="url(#eclat)"/>
+  <rect x="6.4" y="6.4" width="51.2" height="51.2" rx="10.6" fill="none" stroke="url(#bord)" stroke-width="0.8"/>
+
+  <!-- Barres gravées -->
+  <g fill="#FFFFFF" opacity="0.6" transform="translate(0 0.6)"><use href="#b1"/><use href="#b2"/></g>
+  <g fill="#000" opacity="0.35" filter="url(#ombre-barre)" transform="translate(0.3 0.8)"><use href="#b1"/><use href="#b2"/></g>
+  <g fill="url(#barre)"><use href="#b1"/><use href="#b2"/></g>
+  <g fill="none" stroke="#5A5A68" stroke-width="0.35" stroke-linejoin="round" opacity="0.8"><use href="#b1"/><use href="#b2"/></g>
 </svg>

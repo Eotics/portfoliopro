@@ -3,14 +3,14 @@
    Un slime-chat : corps de gelée, oreilles de chat, ailes de chauve-souris, deux orbes
    flottants, une auréole, des moustaches, une bouche "ω" et une marque sur le front.
 
-   Les couleurs viennent du fichier exporté de Nexus (new cat fighter.nexuscombo.json, à la racine
-   du dépôt) : on peut le réexporter puis recompiler, le compagnon suit.
+   Les couleurs viennent du fichier exporté de Nexus (new cat fighter.nexuscombo.json, à côté de
+   ce fichier) : on peut le réexporter puis recompiler, le compagnon suit.
    Les expressions et animations reprennent celles du fichier (animationMap / expressionMap).
 
    Coordonnées du dessin : celles de l'image de référence (≈ 340 × 220), corps centré en x = 180.
 ========================================== */
 
-import combo from "../../new cat fighter.nexuscombo.json";
+import combo from "./new cat fighter.nexuscombo.json";
 
 // Couleurs d'un calque du fichier, complétées par les couleurs par défaut de Nexus
 function couleurs(id, defaut) {

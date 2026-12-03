@@ -1,5 +1,5 @@
 /* ==========================================
-   generer.mjs — Rend la vidéo "Exo présente le portfolio" (immersif/video.html) en MP4
+   generer.mjs — Rend la vidéo "Exo présente le portfolio" (fr/immersif/video.html) en MP4
    1920×1080, 30 images/s, H.264 : lisible partout (LinkedIn, Instagram, Windows, téléphones)
 
    Comment ça marche : chrome-headless-shell (Chrome sans fenêtre) est piloté par le protocole
@@ -13,11 +13,11 @@
    téléchargés dans ~/.cache/exo-video (sauf si NAVIGATEUR / FFMPEG_PATH indiquent leur chemin).
 
    Usage (depuis la racine du dépôt) :
-     node immersif/video/generer.mjs                   → immersif/video/exo-presente-le-portfolio.mp4
-     node immersif/video/generer.mjs --en              → immersif/video/exo-presents-the-portfolio.mp4
+     node assets/immersif/video/generer.mjs                   → assets/immersif/video/exo-presente-le-portfolio.mp4
+     node assets/immersif/video/generer.mjs --en              → assets/immersif/video/exo-presents-the-portfolio.mp4
                                                           (version anglaise : en/immersive/video.html)
-     node immersif/video/generer.mjs --apercu 3,12.5   → images PNG de contrôle (dossier APERCU_DIR
-                                                          ou immersif/video/apercu ; avec --en aussi)
+     node assets/immersif/video/generer.mjs --apercu 3,12.5   → images PNG de contrôle (dossier APERCU_DIR
+                                                          ou assets/immersif/video/apercu ; avec --en aussi)
 ========================================== */
 
 import { execFileSync, spawn } from "node:child_process";
@@ -33,7 +33,7 @@ const args = process.argv.slice(2);
 const EN = args.includes("--en");
 
 const ICI = path.dirname(fileURLToPath(import.meta.url));
-const PAGE = pathToFileURL(EN ? path.join(ICI, "..", "..", "en", "immersive", "video.html") : path.join(ICI, "..", "video.html")).href;
+const PAGE = pathToFileURL(EN ? path.join(ICI, "..", "..", "..", "en", "immersive", "video.html") : path.join(ICI, "..", "..", "..", "fr", "immersif", "video.html")).href;
 const SORTIE = path.join(ICI, EN ? "exo-presents-the-portfolio.mp4" : "exo-presente-le-portfolio.mp4");
 const CACHE = path.join(homedir(), ".cache", "exo-video");
 const IPS = 30;

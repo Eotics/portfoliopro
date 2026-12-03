@@ -1,7 +1,7 @@
 /* ==========================================
-   en/immersive/main.js — Animations de la maquette, VERSION ANGLAISE
+   assets/immersif/js/main-en.js — Animations de la maquette, VERSION ANGLAISE
    Copie de ../../immersif/js/main.js : seuls les libellés du menu et le chemin du son changent.
-   Une correction faite dans immersif/js/main.js doit aussi être reportée ici.
+   Une correction faite dans assets/immersif/js/main.js doit aussi être reportée ici.
    GSAP + ScrollTrigger + SplitText + Lenis (dossier vendor/)
 
    Système de mouvement :
@@ -37,8 +37,8 @@
   });
 
   /* ─── SON QUAND ON CLIQUE SUR LA MASCOTTE ───
-     "J'AVOUEEEE" : extrait audio dans immersif/sons/javoue.m4a */
-  const javoue = new Audio("../../immersif/sons/javoue.m4a");
+     "J'AVOUEEEE" : extrait audio dans assets/immersif/sons/javoue.m4a */
+  const javoue = new Audio("../../assets/immersif/sons/javoue.m4a");
   javoue.preload = "auto";
 
   // Un nouveau clic relance le son depuis le début

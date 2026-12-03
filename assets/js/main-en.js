@@ -1,9 +1,9 @@
 /* ==========================================
-   en/main.js — Scripts du portfolio, VERSION ANGLAISE
+   js/main-en.js — Scripts du portfolio, VERSION ANGLAISE
    Philippe Viman
-   Copie de ../main.js : seuls les textes visibles sont traduits
+   Copie de main.js : seuls les textes visibles sont traduits
    (bande défilante, terminal de la page Contact, messages du formulaire).
-   Une correction faite dans ../main.js doit aussi être reportée ici.
+   Une correction faite dans js/main.js doit aussi être reportée ici.
 ========================================== */
 
 
