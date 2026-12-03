@@ -26,10 +26,9 @@
     <meta name="twitter:card" content="summary_large_image" />
     <!-- /SEO -->
     <title>Projects — Philippe Viman</title>
-    <link
-      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Noto+Sans+JP:wght@300;400;500&family=JetBrains+Mono:wght@300;400;500&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="preload" href="../fonts/syne.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../fonts/noto-sans-jp-sous-ensemble.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="../style.css" />
     <script>try{if(localStorage.getItem("portfoliopro-theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
   </head>
@@ -93,7 +92,7 @@
             <span class="tag">HTML</span><span class="tag">CSS</span
             ><span class="tag">JavaScript</span>
           </div>
-          <div class="project-bg-num" aria-hidden="true">01</div>
+          <div class="project-bg-num" data-num="01" aria-hidden="true"></div>
         </a>
 
         <a
@@ -115,7 +114,7 @@
             <span class="tag">HTML</span><span class="tag">CSS</span
             ><span class="tag">Branding</span>
           </div>
-          <div class="project-bg-num" aria-hidden="true">02</div>
+          <div class="project-bg-num" data-num="02" aria-hidden="true"></div>
         </a>
 
         <a class="project-card reveal" href="arsenal.html">
@@ -131,7 +130,7 @@
             <span class="tag">Linux</span><span class="tag">Windows</span
             ><span class="tag">VirtualBox</span>
           </div>
-          <div class="project-bg-num" aria-hidden="true">03</div>
+          <div class="project-bg-num" data-num="03" aria-hidden="true"></div>
         </a>
 
         <a
@@ -152,7 +151,7 @@
             <span class="tag">Python</span><span class="tag">Web</span
             ><span class="tag">Networks</span>
           </div>
-          <div class="project-bg-num" aria-hidden="true">04</div>
+          <div class="project-bg-num" data-num="04" aria-hidden="true"></div>
         </a>
       </div>
     </div>

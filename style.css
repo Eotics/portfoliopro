@@ -2,6 +2,34 @@
    style.css — Portfolio Philippe Viman
 ========================================== */
 
+/* POLICES — hébergées sur le site (dossier fonts/, licence SIL OFL), plus d'appel à Google Fonts :
+   affichage plus rapide et aucune donnée envoyée à Google.
+   Noto Sans JP ne contient que les caractères japonais utilisés sur le site :
+   un nouveau kanji s'affichera dans la police japonaise du système. */
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 300 500;
+  font-display: swap;
+  src: url("fonts/jetbrains-mono.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Syne";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("fonts/syne.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 300 500;
+  font-display: swap;
+  src: url("fonts/noto-sans-jp-sous-ensemble.woff2") format("woff2");
+}
+
 /* COULEURS GLOBALES — utilisées partout avec var(--nom) */
 :root {
   --bg: #07050f;
@@ -85,7 +113,7 @@ nav {
   color: var(--violet2);
   font-family: "Noto Sans JP", sans-serif;
   font-size: 1rem;
-  opacity: 0.8;
+  opacity: 1;
 }
 
 .nav-links {
@@ -204,7 +232,7 @@ main {
   font-size: 0.7rem;
   font-weight: 300;
   letter-spacing: 0.2em;
-  color: rgba(168, 85, 247, 0.5);
+  color: var(--violet2);
   margin-top: 0.4rem;
 }
 
@@ -378,7 +406,7 @@ footer {
 .footer-jp {
   font-family: "Noto Sans JP", sans-serif;
   font-weight: 300;
-  color: rgba(168, 85, 247, 0.4);
+  color: var(--violet2);
 }
 
 /* ══════════════════
@@ -879,7 +907,7 @@ footer {
   font-size: 0.65rem;
   font-weight: 300;
   letter-spacing: 0.2em;
-  color: rgba(168, 85, 247, 0.5);
+  color: var(--violet2);
   margin-bottom: 0.5rem;
 }
 .skill-card h3 {
@@ -1007,7 +1035,7 @@ footer {
   font-size: 0.65rem;
   font-weight: 300;
   letter-spacing: 0.2em;
-  color: rgba(168, 85, 247, 0.4);
+  color: var(--violet2);
   margin-bottom: 1.5rem;
 }
 .arsenal-block h3 {
@@ -1117,7 +1145,7 @@ footer {
   font-size: 0.6rem;
   font-weight: 300;
   letter-spacing: 0.2em;
-  color: rgba(168, 85, 247, 0.4);
+  color: var(--violet2);
   margin-bottom: 1rem;
 }
 .project-card h3 {
@@ -1144,6 +1172,10 @@ footer {
   pointer-events: none;
   user-select: none;
   line-height: 1;
+}
+/* Numéro décoratif en CSS (data-num) : pur décor, hors du texte de la page */
+.project-bg-num::before {
+  content: attr(data-num);
 }
 
 /* ══════════════════
@@ -1554,6 +1586,9 @@ textarea:focus-visible {
 
 /* Lien des mentions légales dans le pied de page */
 .footer-legal {
+  /* zone cliquable ≥ 24 px (taille de cible tactile) */
+  display: inline-block;
+  padding: 0.35rem 0;
   color: var(--text);
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -1804,10 +1839,10 @@ nav .nav-toggle {
 :root[data-theme="light"] .card-jp,
 :root[data-theme="light"] .arsenal-block-jp,
 :root[data-theme="light"] .project-jp {
-  color: rgba(124, 58, 237, 0.6);
+  color: var(--violet2);
 }
 :root[data-theme="light"] .footer-jp {
-  color: rgba(124, 58, 237, 0.5);
+  color: var(--violet2);
 }
 
 /* Le terminal de la page Contact reste un terminal sombre */
