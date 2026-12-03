@@ -1,72 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <!-- Icône FEVIX Studio : variante d'usage violette, effets néon -->
+  <!-- Icône FEVIX Studio : variante d'usage argent -->
   <defs>
-    <radialGradient id="fond" cx="0.5" cy="0.45" r="0.7">
-      <stop offset="0" stop-color="#2A1846"/>
-      <stop offset="0.6" stop-color="#150D22"/>
-      <stop offset="1" stop-color="#0B0810"/>
+    <linearGradient id="metal" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#F4F3F8"/>
+      <stop offset="0.35" stop-color="#DCDAE4"/>
+      <stop offset="0.65" stop-color="#C9C6D3"/>
+      <stop offset="1" stop-color="#ABA7B8"/>
+    </linearGradient>
+    <radialGradient id="eclat" cx="0.3" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="barre" x1="0" y1="0" x2="0.35" y2="1">
+    <linearGradient id="bord" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#FFFFFF"/>
-      <stop offset="0.35" stop-color="#D9CFFF"/>
-      <stop offset="0.75" stop-color="#A78BFA"/>
-      <stop offset="1" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#8E8A9C"/>
     </linearGradient>
-    <linearGradient id="reflet" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.9"/>
-      <stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0.15"/>
-      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0"/>
+    <linearGradient id="barre" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#3A3A46"/>
+      <stop offset="0.3" stop-color="#1C1C24"/>
+      <stop offset="1" stop-color="#0B0B0F"/>
     </linearGradient>
-    <linearGradient id="arete" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#FFFFFF"/>
-      <stop offset="1" stop-color="#C4B5FD" stop-opacity="0.4"/>
-    </linearGradient>
-    <filter id="flou-large" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="2.6"/>
+    <filter id="ombre" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur stdDeviation="1.6"/>
     </filter>
-    <filter id="flou-moyen" x="-40%" y="-80%" width="180%" height="260%">
-      <feGaussianBlur stdDeviation="1.4"/>
+    <filter id="ombre-barre" x="-30%" y="-50%" width="160%" height="220%">
+      <feGaussianBlur stdDeviation="0.5"/>
     </filter>
-    <filter id="flou-fin" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="0.6"/>
-    </filter>
-    <clipPath id="interieur">
-      <rect x="6" y="6" width="52" height="52" rx="11"/>
-    </clipPath>
-    <path id="b1" d="M13.75 37H22.25Q24.25 37 25.25 35.6L30.25 27.4Q32.75 21 36.75 21H28.25Q26.25 21 25.25 22.4L20.25 30.6Q17.75 37 13.75 37Z"/>
-    <path id="b2" d="M27.25 37H35.75Q37.75 37 38.75 35.6L43.75 27.4Q46.25 21 50.25 21H41.75Q39.75 21 38.75 22.4L33.75 30.6Q31.25 37 27.25 37Z"/>
+    <path id="b1" d="M11.75 38H21.75Q23.35 38 24.35 36.8L33.95 24.6Q35.75 22 37.75 22H27.75Q26.15 22 25.15 23.2L15.55 35.4Q13.75 38 11.75 38Z"/>
+    <path id="b2" d="M26.25 38H36.25Q37.85 38 38.85 36.8L48.45 24.6Q50.25 22 52.25 22H42.25Q40.65 22 39.65 23.2L30.05 35.4Q28.25 38 26.25 38Z"/>
   </defs>
 
-  <!-- Halo néon extérieur -->
-  <rect x="6" y="6" width="52" height="52" rx="11" fill="none" stroke="#8B5CF6" stroke-width="3" filter="url(#flou-large)"/>
+  <!-- Ombre portée -->
+  <rect x="7" y="8.5" width="50" height="50" rx="11" fill="#000" opacity="0.55" filter="url(#ombre)"/>
 
-  <!-- Fond -->
-  <rect x="6" y="6" width="52" height="52" rx="11" fill="url(#fond)"/>
+  <!-- Plaque métal -->
+  <rect x="6" y="6" width="52" height="52" rx="11" fill="url(#metal)"/>
+  <rect x="6" y="6" width="52" height="52" rx="11" fill="url(#eclat)"/>
+  <rect x="6.4" y="6.4" width="51.2" height="51.2" rx="10.6" fill="none" stroke="url(#bord)" stroke-width="0.8"/>
 
-  <!-- Lueur intérieure le long du bord -->
-  <rect x="6" y="6" width="52" height="52" rx="11" fill="none" stroke="#8B5CF6" stroke-width="4" opacity="0.55" clip-path="url(#interieur)" filter="url(#flou-moyen)"/>
-
-  <!-- Tube néon de la bordure -->
-  <rect x="6" y="6" width="52" height="52" rx="11" fill="none" stroke="#A78BFA" stroke-width="1.6" filter="url(#flou-fin)"/>
-  <rect x="6" y="6" width="52" height="52" rx="11" fill="none" stroke="#E4DCFF" stroke-width="0.7"/>
-
-  <!-- Halo violet des barres -->
-  <g fill="#8B5CF6" filter="url(#flou-moyen)" opacity="0.9">
-    <use href="#b1"/><use href="#b2"/>
-  </g>
-
-  <!-- Barres -->
-  <g fill="url(#barre)">
-    <use href="#b1"/><use href="#b2"/>
-  </g>
-
-  <!-- Reflet brillant sur le haut des barres -->
-  <g fill="url(#reflet)">
-    <use href="#b1"/><use href="#b2"/>
-  </g>
-
-  <!-- Arête lumineuse -->
-  <g fill="none" stroke="url(#arete)" stroke-width="0.45" stroke-linejoin="round">
-    <use href="#b1"/><use href="#b2"/>
-  </g>
+  <!-- Barres gravées -->
+  <g fill="#FFFFFF" opacity="0.6" transform="translate(0 0.6)"><use href="#b1"/><use href="#b2"/></g>
+  <g fill="#000" opacity="0.35" filter="url(#ombre-barre)" transform="translate(0.3 0.8)"><use href="#b1"/><use href="#b2"/></g>
+  <g fill="url(#barre)"><use href="#b1"/><use href="#b2"/></g>
+  <g fill="none" stroke="#5A5A68" stroke-width="0.35" stroke-linejoin="round" opacity="0.8"><use href="#b1"/><use href="#b2"/></g>
 </svg>
