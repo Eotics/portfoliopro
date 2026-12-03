@@ -1,7 +1,5 @@
 /* ==========================================
-   en/mockup/main.js — Animations de la maquette, VERSION ANGLAISE
-   Copie de ../../maquette/js/main.js : seuls les libellés du menu et le chemin du son changent.
-   Une correction faite dans maquette/js/main.js doit aussi être reportée ici.
+   main.js — Animations de la maquette
    GSAP + ScrollTrigger + SplitText + Lenis (dossier vendor/)
 
    Système de mouvement :
@@ -23,7 +21,7 @@
   const menu = document.getElementById("menu");
   function basculerMenu(ouvrir) {
     burger.setAttribute("aria-expanded", ouvrir ? "true" : "false");
-    burger.setAttribute("aria-label", ouvrir ? "Close the menu" : "Open the menu");
+    burger.setAttribute("aria-label", ouvrir ? "Fermer le menu" : "Ouvrir le menu");
     menu.hidden = !ouvrir;
     if (ouvrir) menu.querySelector("a").focus();
   }
@@ -37,8 +35,8 @@
   });
 
   /* ─── SON QUAND ON CLIQUE SUR LA MASCOTTE ───
-     "J'AVOUEEEE" : extrait audio dans maquette/sons/javoue.m4a */
-  const javoue = new Audio("../../maquette/sons/javoue.m4a");
+     "J'AVOUEEEE" : extrait audio dans immersif/sons/javoue.m4a */
+  const javoue = new Audio("sons/javoue.m4a");
   javoue.preload = "auto";
 
   // Un nouveau clic relance le son depuis le début
