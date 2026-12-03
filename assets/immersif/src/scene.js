@@ -7,7 +7,7 @@
    window.EXO_RIG (js/main.js) fournit l'intro (0 → 1) et la progression des projets.
 
    Rebuild après modification :
-   npx esbuild immersif/src/scene.js --bundle --minify --format=iife --outfile=immersif/js/scene.js
+   npx esbuild assets/immersif/src/scene.js --bundle --minify --format=iife --outfile=assets/immersif/js/scene.js
 ========================================== */
 
 import * as THREE from "three";

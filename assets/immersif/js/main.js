@@ -35,8 +35,8 @@
   });
 
   /* ─── SON QUAND ON CLIQUE SUR LA MASCOTTE ───
-     "J'AVOUEEEE" : extrait audio dans immersif/sons/javoue.m4a */
-  const javoue = new Audio("sons/javoue.m4a");
+     "J'AVOUEEEE" : extrait audio dans assets/immersif/sons/javoue.m4a */
+  const javoue = new Audio("../../assets/immersif/sons/javoue.m4a");
   javoue.preload = "auto";
 
   // Un nouveau clic relance le son depuis le début

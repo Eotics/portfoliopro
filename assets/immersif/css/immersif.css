@@ -1112,7 +1112,7 @@ html:has(.video-modal[open]) {
   align-items: center;
   gap: clamp(var(--s-4), 2.5vw, var(--s-6));
 }
-/* Photo : immersif/img/photo.jpg (carrée). Sans fichier, les initiales s'affichent. */
+/* Photo : assets/immersif/img/photo.jpg (carrée). Sans fichier, les initiales s'affichent. */
 .sheet__photo {
   position: relative;
   flex: 0 0 auto;
