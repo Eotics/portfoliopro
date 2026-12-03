@@ -6,13 +6,46 @@
       "@id": "https://eotics.github.io/portfoliopro/#site",
       "url": "https://eotics.github.io/portfoliopro/",
       "name": "Philippe Viman — Portfolio",
+      "alternateName": "Exotic 未来",
       "inLanguage": [
         "fr-FR",
         "en"
       ],
       "author": {
         "@id": "https://eotics.github.io/portfoliopro/#philippe-viman"
-      }
+      },
+      "publisher": {
+        "@id": "https://eotics.github.io/portfoliopro/#philippe-viman"
+      },
+      "copyrightHolder": {
+        "@id": "https://eotics.github.io/portfoliopro/#philippe-viman"
+      },
+      "copyrightYear": 2026
+    },
+    {
+      "@type": "Brand",
+      "@id": "https://eotics.github.io/portfoliopro/#exotic",
+      "name": "Exotic 未来",
+      "alternateName": "Exotic",
+      "logo": "https://eotics.github.io/portfoliopro/favicon.svg"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://eotics.github.io/portfoliopro/accueil.html#fil-ariane",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Portfolio",
+          "item": "https://eotics.github.io/portfoliopro/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Accueil",
+          "item": "https://eotics.github.io/portfoliopro/accueil.html"
+        }
+      ]
     },
     {
       "@type": "ProfilePage",
@@ -23,8 +56,17 @@
       "isPartOf": {
         "@id": "https://eotics.github.io/portfoliopro/#site"
       },
+      "breadcrumb": {
+        "@id": "https://eotics.github.io/portfoliopro/accueil.html#fil-ariane"
+      },
       "mainEntity": {
         "@id": "https://eotics.github.io/portfoliopro/#philippe-viman"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://eotics.github.io/portfoliopro/immersif/video/affiche.jpg",
+        "width": 1280,
+        "height": 720
       }
     },
     {
@@ -35,13 +77,29 @@
       "familyName": "Viman",
       "alternateName": "Exotic",
       "jobTitle": "Développeur web — étudiant BTS SIO",
-      "description": "Étudiant en BTS SIO, passionné par le développement web, la cybersécurité et la création de projets modernes.",
+      "description": "Étudiant en BTS SIO, passionné par le développement web, la cybersécurité et la création de projets modernes. Mon objectif : construire, apprendre, évoluer.",
       "url": "https://eotics.github.io/portfoliopro/accueil.html",
-      "image": "https://eotics.github.io/portfoliopro/immersif/video/affiche.jpg",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://eotics.github.io/portfoliopro/immersif/video/affiche.jpg",
+        "width": 1280,
+        "height": 720
+      },
       "email": "mailto:philippe.viman@yahoo.com",
+      "brand": {
+        "@id": "https://eotics.github.io/portfoliopro/#exotic"
+      },
       "knowsLanguage": [
-        "fr",
-        "en"
+        {
+          "@type": "Language",
+          "name": "Français",
+          "alternateName": "fr"
+        },
+        {
+          "@type": "Language",
+          "name": "English",
+          "alternateName": "en"
+        }
       ],
       "knowsAbout": [
         "Développement web",
@@ -75,6 +133,11 @@
         "Support informatique",
         "Montage PC"
       ],
+      "hasOccupation": {
+        "@type": "Occupation",
+        "name": "Développeur web",
+        "skills": "Développement web, HTML, CSS, JavaScript, Node.js, Python, Java, C++, PHP, Tailwind CSS, API REST, AJAX, SQL, MySQL, MariaDB, JSON, Git, GitHub, Cybersécurité, Administration réseau, Cisco, VLAN, DNS, Pare-feu, Windows Server, Linux (Debian, Ubuntu, Kali), VirtualBox, VMware, Support informatique, Montage PC"
+      },
       "hasCredential": {
         "@type": "EducationalOccupationalCredential",
         "name": "BTS SIO (Services informatiques aux organisations)",
@@ -82,6 +145,77 @@
         "educationalLevel": "Bac+2",
         "description": "Formation en cours, diplôme visé en 2027."
       },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "Contact professionnel",
+        "email": "philippe.viman@yahoo.com",
+        "url": "https://eotics.github.io/portfoliopro/contact.html",
+        "availableLanguage": [
+          "fr",
+          "en"
+        ]
+      },
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Développement Web",
+            "description": "HTML / CSS / JavaScript — création de sites modernes, animations, responsive design et interfaces propres.",
+            "provider": {
+              "@id": "https://eotics.github.io/portfoliopro/#philippe-viman"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Systèmes & Réseaux",
+            "description": "Linux / Windows / VirtualBox — administration, virtualisation, configuration et gestion d'environnements techniques.",
+            "provider": {
+              "@id": "https://eotics.github.io/portfoliopro/#philippe-viman"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Cybersécurité",
+            "description": "Sécurité informatique dans le cadre du BTS SIO.",
+            "provider": {
+              "@id": "https://eotics.github.io/portfoliopro/#philippe-viman"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Outils & Workflow",
+            "description": "Git / GitHub / VSCode — gestion de versions, collaboration, documentation et optimisation du workflow.",
+            "provider": {
+              "@id": "https://eotics.github.io/portfoliopro/#philippe-viman"
+            }
+          }
+        }
+      ],
+      "subjectOf": [
+        {
+          "@type": "DigitalDocument",
+          "name": "CV de Philippe Viman",
+          "url": "https://eotics.github.io/portfoliopro/cv-philippe-viman.pdf",
+          "encodingFormat": "application/pdf",
+          "inLanguage": "fr-FR",
+          "author": {
+            "@id": "https://eotics.github.io/portfoliopro/#philippe-viman"
+          }
+        },
+        {
+          "@id": "https://eotics.github.io/portfoliopro/immersif/#video"
+        }
+      ],
       "sameAs": [
         "https://github.com/Eotics",
         "https://www.linkedin.com/in/philippe-viman/",
@@ -90,23 +224,184 @@
       ]
     },
     {
-      "@type": "CreativeWork",
-      "name": "Exotic.IA",
-      "description": "Intelligence artificielle conversationnelle développée pour expérimenter l'interaction web, l'interface futuriste et la personnalisation de l'expérience.",
-      "creator": {
-        "@id": "https://eotics.github.io/portfoliopro/#philippe-viman"
-      },
-      "keywords": "HTML, CSS, JavaScript, IA"
+      "@type": "ItemList",
+      "@id": "https://eotics.github.io/portfoliopro/projects.html#liste",
+      "name": "Projets de Philippe Viman",
+      "url": "https://eotics.github.io/portfoliopro/projects.html",
+      "numberOfItems": 5,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://eotics.github.io/portfoliopro/projects.html#exotic-ia"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://eotics.github.io/portfoliopro/projects.html#portfolio-pro"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://eotics.github.io/portfoliopro/projects.html#systemes-reseaux"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@id": "https://eotics.github.io/portfoliopro/projects.html#projets-bts-sio"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@id": "https://eotics.github.io/portfoliopro/#nexus"
+          }
+        }
+      ]
     },
     {
       "@type": "CreativeWork",
-      "name": "Portfolio Pro",
-      "description": "Portfolio complet et stylisé, thème violet et néon inspiré du cyberpunk japonais, pour présenter mes compétences et mon univers.",
-      "url": "https://eotics.github.io/portfoliopro/",
+      "@id": "https://eotics.github.io/portfoliopro/projects.html#exotic-ia",
+      "name": "Exotic.IA",
+      "description": "Intelligence artificielle conversationnelle développée pour expérimenter l'interaction web, l'interface futuriste et la personnalisation de l'expérience.",
+      "keywords": "IA, Web, Interaction, HTML, CSS, JavaScript",
       "creator": {
         "@id": "https://eotics.github.io/portfoliopro/#philippe-viman"
       },
-      "keywords": "HTML, CSS, JavaScript, Branding"
+      "inLanguage": "fr-FR",
+      "url": "https://eotics.github.io/portfoliopro/projects.html"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://eotics.github.io/portfoliopro/projects.html#portfolio-pro",
+      "name": "Portfolio Pro",
+      "description": "Portfolio complet, moderne et stylisé, au thème violet et néon inspiré du cyberpunk japonais, développé pour présenter mes compétences et mon univers.",
+      "keywords": "Design, Identité, Web, HTML, CSS, Branding",
+      "creator": {
+        "@id": "https://eotics.github.io/portfoliopro/#philippe-viman"
+      },
+      "inLanguage": "fr-FR",
+      "url": "https://eotics.github.io/portfoliopro/projects.html"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://eotics.github.io/portfoliopro/projects.html#systemes-reseaux",
+      "name": "Systèmes & Réseaux",
+      "description": "Mise en place d'environnements virtuels, configuration réseau, gestion de services et optimisation système dans le cadre du BTS SIO.",
+      "keywords": "Linux, Windows, VirtualBox, Virtualisation",
+      "creator": {
+        "@id": "https://eotics.github.io/portfoliopro/#philippe-viman"
+      },
+      "inLanguage": "fr-FR",
+      "url": "https://eotics.github.io/portfoliopro/projects.html"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://eotics.github.io/portfoliopro/projects.html#projets-bts-sio",
+      "name": "Projets BTS SIO",
+      "description": "Ensemble de projets réalisés durant la formation : scripts, sites web, exercices réseaux, documentation et mini-applications.",
+      "keywords": "Python, Web, Réseaux",
+      "creator": {
+        "@id": "https://eotics.github.io/portfoliopro/#philippe-viman"
+      },
+      "inLanguage": "fr-FR",
+      "url": "https://eotics.github.io/portfoliopro/projects.html"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://eotics.github.io/portfoliopro/#nexus",
+      "name": "NEXUS",
+      "description": "Assistant d'IA de bureau (application Tauri) qui appelle des outils sur le poste, et bot Discord en Python qui range automatiquement les liens de veille.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Windows",
+      "programmingLanguage": [
+        "Python",
+        "Rust",
+        "TypeScript"
+      ],
+      "author": {
+        "@id": "https://eotics.github.io/portfoliopro/#philippe-viman"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://eotics.github.io/portfoliopro/veille.html#page",
+      "url": "https://eotics.github.io/portfoliopro/veille.html",
+      "name": "Veille — Philippe Viman",
+      "description": "Veille informatique de Philippe Viman — évolution des Skills de Claude IA, cybersécurité, passkeys et cloud souverain.",
+      "inLanguage": "fr-FR",
+      "isPartOf": {
+        "@id": "https://eotics.github.io/portfoliopro/#site"
+      },
+      "author": {
+        "@id": "https://eotics.github.io/portfoliopro/#philippe-viman"
+      },
+      "hasPart": {
+        "@id": "https://eotics.github.io/portfoliopro/veille-ia-outils-dev.html#article"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://eotics.github.io/portfoliopro/veille-ia-outils-dev.html#article",
+      "mainEntityOfPage": "https://eotics.github.io/portfoliopro/veille-ia-outils-dev.html",
+      "headline": "Veille — IA et outils de développement",
+      "description": "Fiche de veille de Philippe Viman : agents de code, protocole MCP, Agent Skills et risques de sécurité des applications d'IA (OWASP).",
+      "datePublished": "2026-11-24",
+      "dateModified": "2026-11-24",
+      "inLanguage": "fr-FR",
+      "image": "https://eotics.github.io/portfoliopro/immersif/video/affiche.jpg",
+      "author": {
+        "@id": "https://eotics.github.io/portfoliopro/#philippe-viman"
+      },
+      "publisher": {
+        "@id": "https://eotics.github.io/portfoliopro/#philippe-viman"
+      },
+      "isPartOf": {
+        "@id": "https://eotics.github.io/portfoliopro/#site"
+      },
+      "about": [
+        "Agents de code",
+        "Model Context Protocol (MCP)",
+        "Agent Skills",
+        "OWASP Top 10 pour les applications LLM",
+        "Injection de prompt"
+      ],
+      "citation": [
+        "https://blog.modelcontextprotocol.io/posts/2025-12-09-mcp-joins-agentic-ai-foundation/",
+        "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation",
+        "https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation",
+        "https://agentskills.io",
+        "https://genai.owasp.org/resource/owasp-top-10-for-llm-applications-2025/"
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://eotics.github.io/portfoliopro/immersif/#video",
+      "name": "Exo présente le portfolio",
+      "description": "Vidéo de présentation du portfolio de Philippe Viman par Exo, la mascotte 3D de l'Expérience Immersive.",
+      "thumbnailUrl": "https://eotics.github.io/portfoliopro/immersif/video/affiche.jpg",
+      "contentUrl": "https://eotics.github.io/portfoliopro/immersif/video/exo-presente-le-portfolio.mp4",
+      "uploadDate": "2026-10-21",
+      "duration": "PT57S",
+      "inLanguage": "fr-FR",
+      "width": 1280,
+      "height": 720,
+      "creator": {
+        "@id": "https://eotics.github.io/portfoliopro/#philippe-viman"
+      },
+      "isPartOf": {
+        "@type": "WebPage",
+        "url": "https://eotics.github.io/portfoliopro/immersif/",
+        "name": "Philippe Viman — Expérience Immersive"
+      }
     }
   ]
 }
